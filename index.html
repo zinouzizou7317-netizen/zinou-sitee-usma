@@ -2,414 +2,496 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ma Boutique</title>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ma Boutique Gaming</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Rajdhani:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
-:root {
-  --blue:      #2c5f8a;
-  --blue-dark: #1e4165;
-  --blue-mid:  #3a7ab5;
-  --blue-light:#e8f1f8;
-  --orange:    #e8742a;
-  --white:     #ffffff;
-  --gray-bg:   #f5f6f8;
-  --gray-light:#eaecef;
-  --gray-mid:  #c0c5cc;
-  --gray-text: #6b7280;
-  --dark:      #2a2f3a;
-  --border:    #dde2e8;
-  --text:      #333b48;
-}
-
-body {
-  font-family: 'Open Sans', sans-serif;
-  background: var(--gray-bg);
-  color: var(--text);
-  font-size: 14px;
-  line-height: 1.6;
+:root{
+  --black:   #0a0a0a;
+  --dark:    #111111;
+  --dark2:   #1a1a1a;
+  --dark3:   #222222;
+  --panel:   #1e1e1e;
+  --red:     #e8172a;
+  --red2:    #ff2035;
+  --red-dim: rgba(232,23,42,0.15);
+  --orange:  #ff5500;
+  --text:    #ffffff;
+  --muted:   #aaaaaa;
+  --subtle:  #666666;
+  --border:  #2a2a2a;
+  --border2: #333333;
 }
 
-/* ── TOP BAR ── */
-.topbar {
-  background: var(--blue-dark);
-  color: rgba(255,255,255,0.7);
-  font-size: 12px;
-  padding: 7px 0;
-}
-.topbar-inner {
-  max-width: 1180px; margin: 0 auto; padding: 0 20px;
-  display: flex; justify-content: space-between; align-items: center;
-}
-.topbar a { color: rgba(255,255,255,0.7); text-decoration: none; }
-.topbar-right { display: flex; gap: 20px; align-items: center; }
-.topbar-right span { display: flex; align-items: center; gap: 5px; }
+html,body{background:var(--black);color:var(--text);font-family:'Open Sans',sans-serif;font-size:14px;line-height:1.5;min-height:100vh}
 
-/* ── HEADER ── */
-header {
-  background: var(--white);
-  border-bottom: 1px solid var(--border);
-  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
-  position: sticky; top: 0; z-index: 100;
+/* ═══ TOP BAR ═══ */
+.topbar{
+  background:#050505;
+  border-bottom:1px solid var(--border);
+  padding:6px 0;
+  font-size:12px;color:var(--subtle);
 }
-.header-inner {
-  max-width: 1180px; margin: 0 auto; padding: 0 20px;
-  display: flex; align-items: center; justify-content: space-between; height: 68px;
-}
-.logo {
-  font-family: 'Raleway', sans-serif;
-  font-size: 26px; font-weight: 700;
-  color: var(--blue-dark); letter-spacing: -0.5px;
-  display: flex; align-items: center; gap: 8px;
-}
-.logo-dot { color: var(--orange); }
-nav { display: flex; height: 68px; }
-.tab-btn {
-  font-family: 'Raleway', sans-serif;
-  background: none; border: none;
-  font-size: 13px; font-weight: 600;
-  letter-spacing: 0.05em; text-transform: uppercase;
-  color: var(--gray-text);
-  padding: 0 20px; height: 68px; cursor: pointer;
-  border-bottom: 3px solid transparent;
-  transition: all 0.2s;
-}
-.tab-btn:hover { color: var(--blue); }
-.tab-btn.active { color: var(--blue); border-bottom-color: var(--orange); }
+.topbar-inner{max-width:1280px;margin:0 auto;padding:0 20px;display:flex;justify-content:space-between}
+.topbar a{color:var(--subtle);text-decoration:none}
+.topbar .social{display:flex;gap:14px}
 
-/* ── HERO BANNER ── */
-.hero {
-  background: linear-gradient(100deg, var(--blue-dark) 0%, var(--blue) 60%, var(--blue-mid) 100%);
-  padding: 56px 20px;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
+/* ═══ HEADER ═══ */
+header{
+  background:var(--dark);
+  border-bottom:3px solid var(--red);
+  position:sticky;top:0;z-index:200;
 }
-.hero::before, .hero::after {
-  content: '';
-  position: absolute;
-  border-radius: 50%;
-  opacity: 0.07;
-  background: white;
+.header-inner{
+  max-width:1280px;margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;height:70px;gap:20px;
 }
-.hero::before { width: 500px; height: 500px; top: -200px; left: -100px; }
-.hero::after  { width: 300px; height: 300px; bottom: -120px; right: -60px; }
+.logo{
+  font-family:'Oswald',sans-serif;
+  font-size:28px;font-weight:700;
+  text-transform:uppercase;letter-spacing:0.08em;
+  color:var(--text);
+  display:flex;align-items:center;gap:8px;
+  flex-shrink:0;
+}
+.logo-icon{
+  width:36px;height:36px;
+  background:var(--red);
+  clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;
+}
+.logo span{color:var(--red)}
 
-.hero-inner { max-width: 700px; margin: 0 auto; position: relative; z-index: 1; }
-.hero-tag {
-  display: inline-block;
-  background: var(--orange);
-  color: white;
-  font-size: 11px; font-weight: 700;
-  letter-spacing: 0.15em; text-transform: uppercase;
-  padding: 4px 14px; border-radius: 2px;
-  margin-bottom: 16px;
+nav{display:flex;height:70px;margin-left:20px}
+.nav-link{
+  font-family:'Oswald',sans-serif;
+  font-size:13px;font-weight:500;
+  letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--muted);
+  padding:0 16px;height:70px;
+  display:flex;align-items:center;
+  border-bottom:3px solid transparent;
+  margin-bottom:-3px;
+  cursor:pointer;background:none;border-left:none;border-right:none;border-top:none;
+  font-family:'Oswald',sans-serif;
+  transition:all .2s;
 }
-.hero h1 {
-  font-family: 'Raleway', sans-serif;
-  font-size: 36px; font-weight: 700;
-  color: white; line-height: 1.15; margin-bottom: 12px;
-}
-.hero p { color: rgba(255,255,255,0.75); font-size: 15px; font-weight: 300; }
+.nav-link:hover{color:var(--text)}
+.nav-link.active{color:var(--red);border-bottom-color:var(--red)}
 
-/* ── CONTAINER ── */
-.container { max-width: 1180px; margin: 0 auto; padding: 40px 20px; }
-.view { display: none; }
-.view.active { display: block; }
+.header-search{
+  flex:1;max-width:400px;margin-left:auto;
+  display:flex;align-items:center;
+  background:var(--dark3);
+  border:1px solid var(--border2);
+  height:38px;padding:0 14px;gap:8px;
+}
+.header-search input{
+  flex:1;background:none;border:none;outline:none;
+  color:var(--text);font-size:13px;font-family:'Open Sans',sans-serif;
+}
+.header-search input::placeholder{color:var(--subtle)}
 
-/* ── SECTION HEAD ── */
-.section-head {
-  display: flex; align-items: center; gap: 14px;
-  margin-bottom: 30px;
+.btn-header{
+  font-family:'Oswald',sans-serif;
+  font-size:12px;font-weight:600;
+  text-transform:uppercase;letter-spacing:0.1em;
+  background:var(--red);color:#fff;border:none;
+  padding:0 18px;height:38px;cursor:pointer;
+  clip-path:polygon(8px 0%,100% 0%,calc(100% - 8px) 100%,0% 100%);
+  transition:background .15s;white-space:nowrap;
 }
-.section-head h2 {
-  font-family: 'Raleway', sans-serif;
-  font-size: 20px; font-weight: 700;
-  color: var(--blue-dark);
-  white-space: nowrap;
-}
-.section-line { flex: 1; height: 1px; background: var(--border); }
-.section-badge {
-  background: var(--orange); color: white;
-  font-size: 11px; font-weight: 700;
-  padding: 2px 10px; border-radius: 2px;
-  letter-spacing: 0.08em; text-transform: uppercase;
-}
+.btn-header:hover{background:var(--red2)}
 
-/* ── STATS ── */
-.stats-row {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
-  margin-bottom: 36px;
+/* ═══ HERO BANNER ═══ */
+.hero{
+  background:linear-gradient(135deg,#0a0000 0%,#1a0000 30%,#2d0008 60%,#0a0000 100%);
+  border-bottom:1px solid var(--border);
+  padding:50px 20px;
+  position:relative;overflow:hidden;
+  text-align:center;
 }
-.stat-card {
-  background: white;
-  border: 1px solid var(--border);
-  border-top: 3px solid var(--blue);
-  border-radius: 3px;
-  padding: 20px 24px;
-  display: flex; align-items: center; gap: 16px;
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse at 20% 50%,rgba(232,23,42,.25) 0%,transparent 60%),
+    radial-gradient(ellipse at 80% 50%,rgba(232,23,42,.15) 0%,transparent 60%);
 }
-.stat-icon {
-  width: 48px; height: 48px; border-radius: 50%;
-  background: var(--blue-light);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 22px; flex-shrink: 0;
+.hero::after{
+  content:'';position:absolute;inset:0;
+  background:repeating-linear-gradient(
+    90deg,transparent,transparent 80px,rgba(255,255,255,.01) 80px,rgba(255,255,255,.01) 81px
+  ),repeating-linear-gradient(
+    0deg,transparent,transparent 80px,rgba(255,255,255,.01) 80px,rgba(255,255,255,.01) 81px
+  );
 }
-.stat-val {
-  font-family: 'Raleway', sans-serif;
-  font-size: 26px; font-weight: 700;
-  color: var(--blue-dark); line-height: 1;
+.hero-inner{position:relative;z-index:1;max-width:800px;margin:0 auto}
+.hero-eyebrow{
+  font-family:'Oswald',sans-serif;
+  font-size:11px;font-weight:600;
+  letter-spacing:0.3em;text-transform:uppercase;
+  color:var(--red);margin-bottom:12px;
+  display:flex;align-items:center;justify-content:center;gap:12px;
 }
-.stat-label { font-size: 11px; font-weight: 600; color: var(--gray-text); text-transform: uppercase; letter-spacing: 0.07em; margin-top: 3px; }
+.hero-eyebrow::before,.hero-eyebrow::after{content:'';flex:1;max-width:80px;height:1px;background:var(--red);opacity:.5}
+.hero h1{
+  font-family:'Oswald',sans-serif;
+  font-size:clamp(32px,5vw,58px);font-weight:700;
+  text-transform:uppercase;letter-spacing:0.04em;
+  line-height:1.05;margin-bottom:14px;
+  text-shadow:0 0 40px rgba(232,23,42,.4);
+}
+.hero h1 span{
+  color:var(--red);
+  text-shadow:0 0 30px var(--red),0 0 60px rgba(232,23,42,.3);
+}
+.hero p{color:var(--muted);font-size:15px;font-weight:300;max-width:500px;margin:0 auto}
 
-/* ── TOOLBAR ── */
-.toolbar {
-  display: flex; gap: 10px; flex-wrap: wrap;
-  align-items: center; margin-bottom: 24px;
+/* ═══ SECTION ═══ */
+.section-wrap{max-width:1280px;margin:0 auto;padding:40px 20px}
+.section-head{
+  display:flex;align-items:center;gap:16px;
+  margin-bottom:28px;
 }
-.search-box {
-  flex: 1; min-width: 200px;
-  position: relative;
+.section-title{
+  font-family:'Oswald',sans-serif;
+  font-size:20px;font-weight:700;
+  text-transform:uppercase;letter-spacing:0.1em;
+  color:var(--text);
+  display:flex;align-items:center;gap:10px;
 }
-.search-box input {
-  width: 100%;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 3px;
-  font-family: 'Open Sans', sans-serif;
-  font-size: 13px;
-  padding: 8px 12px 8px 34px;
-  color: var(--text);
-  outline: none;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-.search-box input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(44,95,138,0.1); }
-.search-box::before {
-  content: '🔍'; font-size: 13px;
-  position: absolute; left: 10px; top: 50%; transform: translateY(-50%);
-}
-.filter-chips { display: flex; gap: 6px; flex-wrap: wrap; }
-.chip {
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 5px 14px;
-  font-size: 12px; font-weight: 600;
-  color: var(--gray-text);
-  cursor: pointer; transition: all 0.15s;
-  font-family: 'Raleway', sans-serif;
-}
-.chip:hover { border-color: var(--blue); color: var(--blue); }
-.chip.active { background: var(--blue); border-color: var(--blue); color: white; }
-
-/* ── PRODUCT GRID ── */
-.products-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 20px;
-}
-.product-card {
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 3px;
-  overflow: hidden;
-  transition: transform 0.2s, box-shadow 0.2s;
-  animation: popIn 0.3s ease;
-}
-@keyframes popIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
-.product-card:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(0,0,0,0.09); }
-
-.prod-img {
-  width: 100%; height: 190px;
-  background: var(--gray-bg);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 52px;
-  position: relative; overflow: hidden;
-}
-.prod-img img { width:100%; height:100%; object-fit: cover; }
-.prod-img-bar {
-  position: absolute; bottom: 0; left: 0; right: 0;
-  height: 4px; background: var(--orange);
+.section-title::before{content:'';width:4px;height:22px;background:var(--red);display:block}
+.section-line{flex:1;height:1px;background:var(--border2)}
+.section-count{
+  font-family:'Oswald',sans-serif;
+  font-size:11px;font-weight:600;
+  letter-spacing:0.1em;text-transform:uppercase;
+  color:var(--red);
+  background:var(--red-dim);
+  border:1px solid rgba(232,23,42,.3);
+  padding:3px 12px;
 }
 
-.prod-body { padding: 16px 18px 18px; }
-.prod-cat {
-  font-size: 10px; font-weight: 700;
-  letter-spacing: 0.14em; text-transform: uppercase;
-  color: var(--blue-mid); margin-bottom: 5px;
+/* ═══ STATS ═══ */
+.stats-row{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--border);
+  border:1px solid var(--border);
+  margin-bottom:32px;
 }
-.prod-name {
-  font-family: 'Raleway', sans-serif;
-  font-size: 15px; font-weight: 700;
-  color: var(--dark); margin-bottom: 6px; line-height: 1.3;
+.stat{
+  background:var(--panel);
+  padding:18px 20px;
+  display:flex;align-items:center;gap:14px;
 }
-.prod-desc {
-  font-size: 12px; color: var(--gray-text); font-weight: 300;
-  line-height: 1.6; margin-bottom: 12px;
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+.stat-icon{font-size:24px}
+.stat-val{
+  font-family:'Oswald',sans-serif;
+  font-size:28px;font-weight:700;
+  color:var(--red);line-height:1;
 }
-.prod-footer {
-  display: flex; justify-content: space-between; align-items: flex-end;
-  border-top: 1px solid var(--gray-light); padding-top: 12px;
+.stat-label{
+  font-size:10px;font-weight:600;
+  letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--subtle);margin-top:2px;
 }
-.prod-price {
-  font-family: 'Raleway', sans-serif;
-  font-size: 20px; font-weight: 700; color: var(--blue-dark);
-}
-.prod-price small { font-size: 12px; color: var(--gray-text); font-weight: 400; font-family: 'Open Sans', sans-serif; }
-.prod-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
 
-.badge {
-  font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
-  text-transform: uppercase; padding: 3px 8px; border-radius: 2px;
+/* ═══ FILTERS ═══ */
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px;align-items:center}
+.filter-search{flex:1;min-width:200px;display:flex;align-items:center;background:var(--dark3);border:1px solid var(--border2);padding:0 12px;height:36px;gap:8px}
+.filter-search input{flex:1;background:none;border:none;outline:none;color:var(--text);font-size:13px;font-family:inherit}
+.filter-search input::placeholder{color:var(--subtle)}
+.chip{
+  font-family:'Oswald',sans-serif;
+  font-size:11px;font-weight:600;
+  letter-spacing:0.08em;text-transform:uppercase;
+  background:var(--dark3);border:1px solid var(--border2);
+  color:var(--subtle);padding:6px 14px;cursor:pointer;
+  clip-path:polygon(6px 0%,100% 0%,calc(100% - 6px) 100%,0% 100%);
+  transition:all .15s;
 }
-.badge-ok  { background: #e6f7ef; color: #1a7a4a; }
-.badge-low { background: #fff8e6; color: #a86d00; }
-.badge-out { background: #fde9e9; color: #c0392b; }
+.chip:hover{background:var(--dark);color:var(--text);border-color:var(--muted)}
+.chip.active{background:var(--red);border-color:var(--red);color:#fff}
 
-.btn-del {
-  background: none; border: 1px solid var(--border); border-radius: 2px;
-  color: var(--gray-text); font-size: 11px; font-weight: 600;
-  font-family: 'Raleway', sans-serif; letter-spacing: 0.06em; text-transform: uppercase;
-  padding: 4px 10px; cursor: pointer; transition: all 0.15s;
+/* ═══ PRODUCT GRID ═══ */
+.prod-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:2px;
+  background:var(--border);
+  border:1px solid var(--border);
 }
-.btn-del:hover { border-color: #e74c3c; color: #e74c3c; background: #fde9e9; }
+.prod-card{
+  background:var(--panel);
+  overflow:hidden;
+  position:relative;
+  animation:fadeIn .3s ease;
+  cursor:pointer;
+  transition:background .2s;
+}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.prod-card:hover{background:var(--dark3)}
+.prod-card:hover .prod-thumb img,.prod-card:hover .prod-thumb .prod-emoji{transform:scale(1.05)}
+.prod-card:hover .prod-overlay{opacity:1}
 
-/* ── EMPTY ── */
-.empty {
-  background: white; border: 1px solid var(--border);
-  grid-column: 1/-1; text-align: center; padding: 80px 20px; border-radius: 3px;
+.prod-thumb{
+  width:100%;height:200px;
+  position:relative;overflow:hidden;
+  background:var(--dark2);
+  display:flex;align-items:center;justify-content:center;
 }
-.empty-icon { font-size: 56px; opacity: 0.3; margin-bottom: 16px; }
-.empty h3 { font-family: 'Raleway', sans-serif; font-size: 20px; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
-.empty p { color: var(--gray-text); font-size: 13px; margin-bottom: 20px; }
+.prod-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;display:block}
+.prod-emoji{font-size:64px;transition:transform .4s ease}
+.prod-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(0,0,0,.85) 0%,transparent 50%);
+  opacity:.6;transition:opacity .25s;
+}
+.prod-red-bar{
+  position:absolute;bottom:0;left:0;right:0;height:3px;
+  background:var(--red);
+  box-shadow:0 0 12px var(--red);
+}
+.prod-cat-tag{
+  position:absolute;top:10px;left:10px;
+  font-family:'Oswald',sans-serif;
+  font-size:9px;font-weight:700;
+  letter-spacing:0.15em;text-transform:uppercase;
+  background:var(--red);color:#fff;
+  padding:3px 8px;
+  clip-path:polygon(0 0,calc(100% - 6px) 0,100% 50%,calc(100% - 6px) 100%,0 100%);
+}
+.prod-stock-badge{
+  position:absolute;top:10px;right:10px;
+  font-size:9px;font-weight:700;
+  letter-spacing:0.08em;text-transform:uppercase;
+  padding:3px 8px;border:1px solid;
+}
+.b-ok{background:rgba(0,255,80,.1);color:#00ff50;border-color:rgba(0,255,80,.3)}
+.b-low{background:rgba(255,170,0,.1);color:#ffaa00;border-color:rgba(255,170,0,.3)}
+.b-out{background:rgba(232,23,42,.1);color:var(--red);border-color:rgba(232,23,42,.3)}
 
-/* ── FORM LAYOUT ── */
-.form-layout { display: grid; grid-template-columns: 1fr 320px; gap: 24px; align-items: start; }
-.form-panel {
-  background: white; border: 1px solid var(--border); border-radius: 3px;
-  border-top: 4px solid var(--blue); padding: 32px;
+.prod-body{padding:14px 16px 16px}
+.prod-cat{font-family:'Oswald',sans-serif;font-size:10px;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+.prod-name{font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;color:var(--text);letter-spacing:.02em;margin-bottom:6px;line-height:1.2}
+.prod-desc{font-size:12px;color:var(--subtle);font-weight:300;line-height:1.5;margin-bottom:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prod-footer{
+  display:flex;align-items:center;justify-content:space-between;
+  border-top:1px solid var(--border);padding-top:10px;
 }
-.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.form-group { display: flex; flex-direction: column; gap: 6px; }
-.form-group.full { grid-column: 1/-1; }
-label {
-  font-family: 'Raleway', sans-serif;
-  font-size: 11px; font-weight: 700;
-  letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--gray-text);
+.prod-price{font-family:'Oswald',sans-serif;font-size:22px;font-weight:700;color:var(--text)}
+.prod-price small{font-size:12px;font-weight:400;color:var(--subtle);font-family:'Open Sans',sans-serif}
+.btn-del{
+  font-family:'Oswald',sans-serif;
+  font-size:10px;font-weight:600;
+  letter-spacing:0.1em;text-transform:uppercase;
+  background:none;border:1px solid var(--border2);color:var(--subtle);
+  padding:4px 10px;cursor:pointer;
+  transition:all .15s;
 }
-input[type=text], input[type=number], textarea, select {
-  font-family: 'Open Sans', sans-serif;
-  font-size: 13px; padding: 9px 12px;
-  background: var(--gray-bg); border: 1px solid var(--border); border-radius: 3px;
-  color: var(--text); outline: none; width: 100%;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-input:focus, textarea:focus, select:focus {
-  background: white; border-color: var(--blue);
-  box-shadow: 0 0 0 3px rgba(44,95,138,0.1);
-}
-textarea { resize: vertical; min-height: 90px; }
-select { cursor: pointer; }
+.btn-del:hover{border-color:var(--red);color:var(--red);background:var(--red-dim)}
 
-.upload-zone {
-  border: 2px dashed var(--gray-mid); border-radius: 3px;
-  padding: 24px; text-align: center; cursor: pointer;
-  background: var(--gray-bg); transition: all 0.2s;
+/* ═══ EMPTY ═══ */
+.empty{
+  grid-column:1/-1;
+  background:var(--panel);
+  text-align:center;padding:80px 20px;
 }
-.upload-zone:hover { border-color: var(--blue); background: var(--blue-light); }
-.upload-zone input { display: none; }
-.upload-icon { font-size: 28px; margin-bottom: 8px; }
-.upload-zone p { font-size: 13px; color: var(--gray-text); margin-bottom: 4px; }
-.upload-zone span { font-size: 11px; font-weight: 700; color: var(--blue); text-transform: uppercase; letter-spacing: 0.08em; }
-#preview-img { width: 100%; max-height: 200px; object-fit: contain; border-radius: 3px; display: none; margin-top: 12px; }
+.empty-icon{font-size:60px;opacity:.25;margin-bottom:16px}
+.empty h3{font-family:'Oswald',sans-serif;font-size:24px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--text);margin-bottom:10px}
+.empty p{color:var(--subtle);font-size:14px;margin-bottom:24px}
 
-.btn-primary {
-  background: var(--orange); color: white; border: none;
-  font-family: 'Raleway', sans-serif; font-weight: 700;
-  font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase;
-  padding: 13px 28px; border-radius: 3px;
-  cursor: pointer; width: 100%; margin-top: 20px;
-  transition: background 0.15s, transform 0.1s;
+/* ═══ MODAL ═══ */
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:300;display:flex;align-items:center;justify-content:center;padding:20px}
+.modal-bg.hidden{display:none}
+.modal{
+  background:var(--dark2);
+  border:1px solid var(--border2);
+  border-top:3px solid var(--red);
+  width:100%;max-width:600px;
+  max-height:90vh;overflow-y:auto;
+  padding:32px;
 }
-.btn-primary:hover { background: #c85e1e; }
-.btn-primary:active { transform: scale(0.98); }
+.modal-title{
+  font-family:'Oswald',sans-serif;
+  font-size:22px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.08em;
+  color:var(--text);margin-bottom:24px;
+  display:flex;align-items:center;gap:10px;
+}
+.modal-title::before{content:'';width:4px;height:24px;background:var(--red);display:block}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fg{display:flex;flex-direction:column;gap:6px}
+.fg.full{grid-column:1/-1}
+label{
+  font-family:'Oswald',sans-serif;
+  font-size:10px;font-weight:600;
+  letter-spacing:0.15em;text-transform:uppercase;color:var(--subtle);
+}
+input[type=text],input[type=number],textarea,select{
+  background:var(--dark3);
+  border:1px solid var(--border2);
+  color:var(--text);font-family:'Open Sans',sans-serif;font-size:14px;
+  padding:9px 12px;outline:none;width:100%;
+  transition:border-color .2s;
+}
+input:focus,textarea:focus,select:focus{border-color:var(--red);box-shadow:0 0 0 2px rgba(232,23,42,.15)}
+textarea{resize:vertical;min-height:80px}
+select option{background:var(--dark2)}
 
-/* ── SIDEBAR ── */
-.sidebar { display: flex; flex-direction: column; gap: 16px; }
-.sidebar-card {
-  background: white; border: 1px solid var(--border); border-radius: 3px; overflow: hidden;
+.upload-zone{
+  border:2px dashed var(--border2);
+  padding:24px;text-align:center;cursor:pointer;
+  background:var(--dark3);transition:all .2s;
 }
-.sidebar-head {
-  background: var(--blue-dark); color: white;
-  font-family: 'Raleway', sans-serif; font-size: 12px; font-weight: 700;
-  letter-spacing: 0.1em; text-transform: uppercase;
-  padding: 12px 18px;
-}
-.sidebar-body { padding: 16px 18px; }
-.sidebar-body ul { list-style: none; }
-.sidebar-body li {
-  font-size: 12px; color: var(--gray-text);
-  padding: 7px 0; border-bottom: 1px solid var(--gray-light);
-  display: flex; align-items: flex-start; gap: 8px;
-}
-.sidebar-body li:last-child { border-bottom: none; }
-.sidebar-body li::before { content: '✓'; color: var(--blue-mid); font-weight: 700; flex-shrink: 0; }
+.upload-zone:hover{border-color:var(--red);background:var(--red-dim)}
+.upload-zone input{display:none}
+.up-icon{font-size:32px;margin-bottom:8px}
+.upload-zone p{font-size:13px;color:var(--subtle);margin-bottom:4px}
+.upload-zone span{font-family:'Oswald',sans-serif;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+#preview-img{width:100%;max-height:180px;object-fit:contain;display:none;margin-top:12px}
 
-.sidebar-highlight {
-  background: var(--blue-dark); border-radius: 3px;
-  padding: 20px 18px; text-align: center;
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:24px}
+.btn-cancel{
+  font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;
+  background:none;border:1px solid var(--border2);color:var(--muted);
+  padding:10px 24px;cursor:pointer;transition:all .15s;
 }
-.sidebar-highlight p { color: rgba(255,255,255,0.8); font-size: 12px; margin-bottom: 10px; }
-.sidebar-highlight strong { color: white; font-family: 'Raleway', sans-serif; font-size: 15px; font-weight: 700; display: block; margin-bottom: 12px; }
-
-/* ── TOAST ── */
-.toast {
-  position: fixed; bottom: 24px; right: 24px;
-  background: var(--blue-dark); color: white;
-  padding: 12px 20px; border-radius: 3px;
-  font-size: 13px; font-weight: 600;
-  font-family: 'Raleway', sans-serif;
-  box-shadow: 0 6px 24px rgba(0,0,0,0.15);
-  transform: translateY(80px); opacity: 0;
-  transition: all 0.3s; z-index: 999;
-  border-left: 4px solid var(--orange);
+.btn-cancel:hover{border-color:var(--muted);color:var(--text)}
+.btn-submit{
+  font-family:'Oswald',sans-serif;font-size:13px;font-weight:700;
+  letter-spacing:.12em;text-transform:uppercase;
+  background:var(--red);color:#fff;border:none;
+  padding:10px 28px;cursor:pointer;
+  clip-path:polygon(10px 0%,100% 0%,calc(100% - 10px) 100%,0% 100%);
+  transition:background .15s;
 }
-.toast.show { transform: translateY(0); opacity: 1; }
+.btn-submit:hover{background:var(--red2)}
 
-/* ── FOOTER ── */
-footer {
-  background: var(--blue-dark);
-  color: rgba(255,255,255,0.6);
-  text-align: center; padding: 24px 20px;
-  font-size: 12px; margin-top: 60px;
+/* ═══ FAB ═══ */
+.fab{
+  position:fixed;bottom:28px;right:28px;
+  font-family:'Oswald',sans-serif;font-size:13px;font-weight:700;
+  letter-spacing:.1em;text-transform:uppercase;
+  background:var(--red);color:#fff;border:none;
+  padding:14px 26px;cursor:pointer;z-index:99;
+  display:flex;align-items:center;gap:10px;
+  box-shadow:0 4px 30px rgba(232,23,42,.5);
+  clip-path:polygon(12px 0%,100% 0%,calc(100% - 12px) 100%,0% 100%);
+  transition:all .2s;
 }
-footer span { color: var(--orange); font-weight: 600; }
+.fab:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 6px 40px rgba(232,23,42,.7)}
 
-/* ── RESPONSIVE ── */
-@media(max-width:768px){
-  .form-layout { grid-template-columns: 1fr; }
-  .form-grid { grid-template-columns: 1fr; }
-  .stats-row { grid-template-columns: 1fr; }
-  header { padding: 0; }
-  .tab-btn { padding: 0 12px; font-size: 11px; }
-  .hero h1 { font-size: 26px; }
+/* ═══ TOAST ═══ */
+.toast{
+  position:fixed;bottom:100px;left:50%;transform:translateX(-50%) translateY(80px);
+  background:var(--dark3);color:var(--text);
+  padding:12px 22px;font-family:'Oswald',sans-serif;font-size:14px;font-weight:500;letter-spacing:.06em;
+  border-left:3px solid var(--red);box-shadow:0 4px 24px rgba(0,0,0,.6);
+  opacity:0;transition:all .3s;z-index:999;white-space:nowrap;
+}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+
+/* ═══ FOOTER ═══ */
+footer{
+  background:#050505;
+  border-top:1px solid var(--border);
+  padding:24px 20px;text-align:center;
+  font-size:12px;color:var(--subtle);
+  margin-top:40px;
+}
+footer strong{color:var(--red);font-family:'Oswald',sans-serif;font-weight:700;letter-spacing:.05em}
+
+/* ═══ VIEWS ═══ */
+.view{display:none}
+.view.active{display:block}
+
+/* ═══ FORM VIEW ═══ */
+.form-page{max-width:1280px;margin:0 auto;padding:40px 20px;display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:start}
+.form-panel{background:var(--panel);border:1px solid var(--border2);border-top:3px solid var(--red);padding:28px}
+.sidebar{display:flex;flex-direction:column;gap:16px}
+.sidebar-card{background:var(--panel);border:1px solid var(--border2);overflow:hidden}
+.sidebar-head{background:var(--dark);border-bottom:1px solid var(--border2);padding:12px 16px;font-family:'Oswald',sans-serif;font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:8px}
+.sidebar-head::before{content:'';width:3px;height:14px;background:var(--red)}
+.sidebar-body{padding:14px 16px}
+.sidebar-body ul{list-style:none}
+.sidebar-body li{font-size:12px;color:var(--subtle);padding:6px 0;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:8px}
+.sidebar-body li:last-child{border-bottom:none}
+.sidebar-body li::before{content:'▶';color:var(--red);font-size:8px;margin-top:3px;flex-shrink:0}
+
+@media(max-width:900px){
+  .form-page{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .stats-row{grid-template-columns:1fr}
 }
 </style>
 </head>
 <body>
 
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- MODAL -->
+<div class="modal-bg hidden" id="modal-bg">
+  <div class="modal">
+    <div class="modal-title">Publier un produit</div>
+    <div class="form-grid">
+      <div class="fg full">
+        <label>Photo du produit</label>
+        <div class="upload-zone" onclick="document.getElementById('img-input').click()">
+          <input type="file" id="img-input" accept="image/*" onchange="previewImg(this)">
+          <div class="up-icon">📷</div>
+          <p>Cliquez pour choisir une image</p>
+          <span>JPG · PNG · WEBP</span>
+          <img id="preview-img" src="" alt="">
+        </div>
+      </div>
+      <div class="fg full">
+        <label>Nom du produit *</label>
+        <input type="text" id="f-nom" placeholder="Ex : Robe d'été fleurie" maxlength="80">
+      </div>
+      <div class="fg full">
+        <label>Description</label>
+        <textarea id="f-desc" placeholder="Matière, couleur, taille disponible..."></textarea>
+      </div>
+      <div class="fg">
+        <label>Prix (DA) *</label>
+        <input type="number" id="f-prix" placeholder="0" min="0">
+      </div>
+      <div class="fg">
+        <label>Quantité en stock</label>
+        <input type="number" id="f-stock" value="1" min="0">
+      </div>
+      <div class="fg">
+        <label>Catégorie</label>
+        <select id="f-cat">
+          <option>Général</option><option>Vêtements</option><option>Chaussures</option>
+          <option>Accessoires</option><option>Électronique</option>
+          <option>Maison &amp; Déco</option><option>Alimentation</option>
+          <option>Beauté</option><option>Sport</option><option>Autre</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label>Catégorie personnalisée</label>
+        <input type="text" id="f-cat-custom" placeholder="Ou créez la vôtre...">
+      </div>
+    </div>
+    <div class="modal-actions">
+      <button class="btn-cancel" onclick="closeModal()">Annuler</button>
+      <button class="btn-submit" onclick="publier()">Publier</button>
+    </div>
+  </div>
+</div>
+
 <!-- TOP BAR -->
 <div class="topbar">
   <div class="topbar-inner">
-    <span>📍 Algérie &nbsp;|&nbsp; ✉ contact@maboutique.dz</span>
-    <div class="topbar-right">
-      <span>📞 +213 XX XX XX XX</span>
-      <span>🕐 Lun–Sam, 08h–18h</span>
-    </div>
+    <span>🎮 Ma Boutique Gaming — Algérie &nbsp;|&nbsp; contact@maboutique.dz</span>
+    <div class="social"><a href="#">Discord</a><a href="#">Twitch</a><a href="#">Instagram</a></div>
   </div>
 </div>
 
@@ -417,323 +499,317 @@ footer span { color: var(--orange); font-weight: 600; }
 <header>
   <div class="header-inner">
     <div class="logo">
-      <span>Ma</span><span class="logo-dot">Boutique</span>
+      <div class="logo-icon">🎮</div>
+      Ma<span>Shop</span>
     </div>
     <nav>
-      <button class="tab-btn active" onclick="showView('catalogue')">Catalogue</button>
-      <button class="tab-btn" onclick="showView('ajouter')">+ Ajouter un produit</button>
+      <button class="nav-link active" onclick="showView('catalogue')">Catalogue</button>
+      <button class="nav-link" onclick="showView('ajouter')">Publier</button>
+      <button class="nav-link">Promotions</button>
+      <button class="nav-link">Contact</button>
     </nav>
+    <div class="header-search">
+      <span style="color:var(--subtle);font-size:14px">🔍</span>
+      <input type="text" id="header-search" placeholder="Rechercher un produit..." oninput="syncSearch()">
+    </div>
+    <button class="btn-header" onclick="openModal()">+ Publier</button>
   </div>
 </header>
 
-<!-- TOAST -->
-<div class="toast" id="toast"></div>
-
-<!-- ═══════════ VUE CATALOGUE ═══════════ -->
+<!-- ═══════ VUE CATALOGUE ═══════ -->
 <div class="view active" id="view-catalogue">
+
+  <!-- HERO -->
   <div class="hero">
     <div class="hero-inner">
-      <div class="hero-tag">Boutique en ligne</div>
-      <h1>Mon Catalogue Produits</h1>
+      <div class="hero-eyebrow">Boutique en ligne</div>
+      <h1>Mon <span>Catalogue</span><br>Produits</h1>
       <p id="hero-sub">Gérez, publiez et suivez tous vos produits en temps réel</p>
     </div>
   </div>
-  <div class="container">
+
+  <div class="section-wrap">
 
     <!-- STATS -->
     <div class="stats-row">
-      <div class="stat-card">
-        <div class="stat-icon">📦</div>
-        <div>
-          <div class="stat-val" id="stat-total">0</div>
-          <div class="stat-label">Produits publiés</div>
-        </div>
+      <div class="stat">
+        <span class="stat-icon">📦</span>
+        <div><div class="stat-val" id="stat-total">0</div><div class="stat-label">Produits publiés</div></div>
       </div>
-      <div class="stat-card">
-        <div class="stat-icon">🏷️</div>
-        <div>
-          <div class="stat-val" id="stat-cats">0</div>
-          <div class="stat-label">Catégories</div>
-        </div>
+      <div class="stat">
+        <span class="stat-icon">🏷️</span>
+        <div><div class="stat-val" id="stat-cats">0</div><div class="stat-label">Catégories</div></div>
       </div>
-      <div class="stat-card" style="border-top-color: var(--orange)">
-        <div class="stat-icon" style="background:#fff3e8">💰</div>
-        <div>
-          <div class="stat-val" id="stat-val" style="color:var(--orange)">0</div>
-          <div class="stat-label">Valeur stock (DA)</div>
-        </div>
+      <div class="stat">
+        <span class="stat-icon">💰</span>
+        <div><div class="stat-val" id="stat-val">0</div><div class="stat-label">Valeur stock (DA)</div></div>
       </div>
     </div>
 
-    <!-- TOOLBAR -->
-    <div class="toolbar">
-      <div class="search-box">
-        <input type="text" id="search-input" placeholder="Rechercher un produit..." oninput="render()">
+    <!-- FILTERS -->
+    <div class="filters">
+      <div class="filter-search">
+        <span style="color:var(--subtle)">🔍</span>
+        <input type="text" id="search-input" placeholder="Filtrer les produits..." oninput="render()">
       </div>
-      <div class="filter-chips" id="chips"></div>
+      <div id="chips" style="display:flex;gap:6px;flex-wrap:wrap"></div>
     </div>
 
-    <!-- TITLE -->
+    <!-- SECTION TITLE -->
     <div class="section-head">
-      <h2>Mes Produits</h2>
+      <div class="section-title">Mes Produits</div>
       <div class="section-line"></div>
-      <span class="section-badge" id="count-badge">0 produit</span>
+      <div class="section-count" id="count-badge">0 produit</div>
     </div>
 
     <!-- GRID -->
-    <div class="products-grid" id="grid"></div>
+    <div class="prod-grid" id="grid"></div>
 
   </div>
 </div>
 
-<!-- ═══════════ VUE FORMULAIRE ═══════════ -->
+<!-- ═══════ VUE FORMULAIRE ═══════ -->
 <div class="view" id="view-ajouter">
-  <div class="hero">
+
+  <div class="hero" style="padding:36px 20px">
     <div class="hero-inner">
-      <div class="hero-tag">Publication</div>
-      <h1>Publier un Nouveau Produit</h1>
-      <p>Remplissez le formulaire ci-dessous pour mettre votre produit en ligne</p>
+      <div class="hero-eyebrow">Publication</div>
+      <h1>Publier un <span>Nouveau</span> Produit</h1>
     </div>
   </div>
-  <div class="container">
-    <div class="section-head">
-      <h2>Informations du produit</h2>
-      <div class="section-line"></div>
+
+  <div class="form-page">
+    <div class="form-panel">
+      <div class="modal-title" style="margin-bottom:20px">Informations du produit</div>
+      <div class="form-grid">
+        <div class="fg full">
+          <label>Photo du produit</label>
+          <div class="upload-zone" onclick="document.getElementById('img-input2').click()">
+            <input type="file" id="img-input2" accept="image/*" onchange="previewImg2(this)">
+            <div class="up-icon">📷</div>
+            <p>Cliquez pour choisir une image</p>
+            <span>JPG · PNG · WEBP</span>
+            <img id="preview-img2" src="" alt="" style="width:100%;max-height:180px;object-fit:contain;display:none;margin-top:12px">
+          </div>
+        </div>
+        <div class="fg full">
+          <label>Nom du produit *</label>
+          <input type="text" id="f2-nom" placeholder="Ex : Robe d'été fleurie" maxlength="80">
+        </div>
+        <div class="fg full">
+          <label>Description</label>
+          <textarea id="f2-desc" placeholder="Décrivez votre produit..."></textarea>
+        </div>
+        <div class="fg"><label>Prix (DA) *</label><input type="number" id="f2-prix" placeholder="0" min="0"></div>
+        <div class="fg"><label>Stock</label><input type="number" id="f2-stock" value="1" min="0"></div>
+        <div class="fg">
+          <label>Catégorie</label>
+          <select id="f2-cat">
+            <option>Général</option><option>Vêtements</option><option>Chaussures</option>
+            <option>Accessoires</option><option>Électronique</option>
+            <option>Maison &amp; Déco</option><option>Alimentation</option>
+            <option>Beauté</option><option>Sport</option><option>Autre</option>
+          </select>
+        </div>
+        <div class="fg"><label>Catégorie perso</label><input type="text" id="f2-cat-custom" placeholder="Ou créez la vôtre..."></div>
+      </div>
+      <div style="margin-top:24px">
+        <button class="btn-submit" style="clip-path:none;padding:12px 32px;font-size:14px" onclick="publier2()">▶ PUBLIER LE PRODUIT</button>
+      </div>
     </div>
 
-    <div class="form-layout">
-      <!-- FORMULAIRE -->
-      <div class="form-panel">
-        <div class="form-grid">
-
-          <div class="form-group full">
-            <label>Photo du produit</label>
-            <div class="upload-zone" onclick="document.getElementById('img-input').click()">
-              <input type="file" id="img-input" accept="image/*" onchange="previewImg(this)">
-              <div class="upload-icon">📷</div>
-              <p>Cliquez pour uploader une photo</p>
-              <span>JPG · PNG · WEBP · max 5 Mo</span>
-              <img id="preview-img" src="" alt="">
-            </div>
-          </div>
-
-          <div class="form-group full">
-            <label>Nom du produit *</label>
-            <input type="text" id="f-nom" placeholder="Ex : Robe d'été fleurie" maxlength="80">
-          </div>
-
-          <div class="form-group full">
-            <label>Description</label>
-            <textarea id="f-desc" placeholder="Décrivez votre produit : matière, couleur, taille disponible..."></textarea>
-          </div>
-
-          <div class="form-group">
-            <label>Prix (DA) *</label>
-            <input type="number" id="f-prix" placeholder="0" min="0">
-          </div>
-
-          <div class="form-group">
-            <label>Quantité en stock</label>
-            <input type="number" id="f-stock" value="1" min="0">
-          </div>
-
-          <div class="form-group">
-            <label>Catégorie</label>
-            <select id="f-cat">
-              <option>Général</option>
-              <option>Vêtements</option>
-              <option>Chaussures</option>
-              <option>Accessoires</option>
-              <option>Électronique</option>
-              <option>Maison &amp; Déco</option>
-              <option>Alimentation</option>
-              <option>Beauté</option>
-              <option>Sport</option>
-              <option>Autre</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label>Catégorie personnalisée</label>
-            <input type="text" id="f-cat-custom" placeholder="Ou créez la vôtre...">
-          </div>
-
+    <div class="sidebar">
+      <div class="sidebar-card">
+        <div class="sidebar-head">Conseils</div>
+        <div class="sidebar-body">
+          <ul>
+            <li>Ajoutez une photo nette et bien éclairée</li>
+            <li>Titre clair incluant marque et modèle</li>
+            <li>Précisez matière, taille et couleur</li>
+            <li>Prix juste et compétitif</li>
+            <li>Mettez à jour votre stock</li>
+          </ul>
         </div>
-        <button class="btn-primary" onclick="publier()">➤ Publier le produit</button>
       </div>
-
-      <!-- SIDEBAR -->
-      <div class="sidebar">
-        <div class="sidebar-card">
-          <div class="sidebar-head">Conseils pour mieux vendre</div>
-          <div class="sidebar-body">
-            <ul>
-              <li>Ajoutez une photo de qualité, bien éclairée</li>
-              <li>Rédigez un titre court et descriptif</li>
-              <li>Précisez la matière, taille et couleur</li>
-              <li>Fixez un prix compétitif et juste</li>
-              <li>Mettez à jour votre stock régulièrement</li>
-              <li>Créez des catégories pour mieux organiser</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="sidebar-card">
-          <div class="sidebar-head">Catégories populaires</div>
-          <div class="sidebar-body">
-            <ul>
-              <li>Vêtements &amp; Mode</li>
-              <li>Électronique &amp; High-tech</li>
-              <li>Maison &amp; Décoration</li>
-              <li>Beauté &amp; Bien-être</li>
-              <li>Sport &amp; Loisirs</li>
-              <li>Alimentation &amp; Épicerie</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="sidebar-highlight">
-          <p>Vos données sont sauvegardées automatiquement</p>
-          <strong>🔒 Stockage local sécurisé</strong>
-          <button class="btn-primary" style="margin-top:0;background:var(--orange)" onclick="showView('catalogue')">Voir mon catalogue</button>
+      <div class="sidebar-card">
+        <div class="sidebar-head">Catégories populaires</div>
+        <div class="sidebar-body">
+          <ul>
+            <li>Vêtements &amp; Mode</li>
+            <li>Électronique &amp; Tech</li>
+            <li>Maison &amp; Décoration</li>
+            <li>Beauté &amp; Bien-être</li>
+            <li>Sport &amp; Loisirs</li>
+          </ul>
         </div>
       </div>
     </div>
   </div>
 </div>
 
+<!-- FAB -->
+<button class="fab" onclick="openModal()">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+  Publier un produit
+</button>
+
+<!-- FOOTER -->
 <footer>
-  &copy; 2026 <span>MaBoutique</span> — Tous droits réservés — Algérie
+  <strong>MASHOP</strong> &nbsp;·&nbsp; Algérie &nbsp;·&nbsp; © 2026 &nbsp;·&nbsp; Tous droits réservés
 </footer>
 
 <script>
-var produits = JSON.parse(localStorage.getItem('mb_prods') || '[]');
+var prods = JSON.parse(localStorage.getItem('gaming_boutique') || '[]');
 var filtre = 'tous';
 
-function save(){ localStorage.setItem('mb_prods', JSON.stringify(produits)); }
+function save(){ localStorage.setItem('gaming_boutique', JSON.stringify(prods)); }
 
 function showView(v){
-  document.querySelectorAll('.view').forEach(function(el){ el.classList.remove('active'); });
-  document.querySelectorAll('.tab-btn').forEach(function(el){ el.classList.remove('active'); });
+  document.querySelectorAll('.view').forEach(function(el){el.classList.remove('active')});
+  document.querySelectorAll('.nav-link').forEach(function(el){el.classList.remove('active')});
   document.getElementById('view-'+v).classList.add('active');
-  document.querySelectorAll('.tab-btn')[v==='catalogue'?0:1].classList.add('active');
+  var idx = v==='catalogue'?0:1;
+  document.querySelectorAll('.nav-link')[idx].classList.add('active');
   if(v==='catalogue') render();
+  window.scrollTo(0,0);
 }
 
-function previewImg(input){
-  var file = input.files[0];
-  if(!file) return;
-  var reader = new FileReader();
-  reader.onload = function(e){
-    var img = document.getElementById('preview-img');
-    img.src = e.target.result;
-    img.style.display = 'block';
-  };
-  reader.readAsDataURL(file);
-}
-
-function toast(msg){
-  var t = document.getElementById('toast');
-  t.textContent = msg;
-  t.classList.add('show');
-  setTimeout(function(){ t.classList.remove('show'); }, 3000);
-}
-
-function publier(){
-  var nom = document.getElementById('f-nom').value.trim();
-  var prix = parseFloat(document.getElementById('f-prix').value);
-  var desc = document.getElementById('f-desc').value.trim();
-  var stock = parseInt(document.getElementById('f-stock').value)||0;
-  var catS = document.getElementById('f-cat').value;
-  var catC = document.getElementById('f-cat-custom').value.trim();
-  var cat = catC || catS;
-  var imgEl = document.getElementById('preview-img');
-  var img = imgEl.src && imgEl.src.startsWith('data:') ? imgEl.src : null;
-
-  if(!nom){ toast('⚠ Saisissez un nom de produit'); return; }
-  if(isNaN(prix)||prix<0){ toast('⚠ Saisissez un prix valide'); return; }
-
-  produits.unshift({ id: Date.now(), nom:nom, prix:prix, desc:desc, stock:stock, cat:cat, img:img });
-  save();
-  document.getElementById('f-nom').value='';
-  document.getElementById('f-desc').value='';
-  document.getElementById('f-prix').value='';
-  document.getElementById('f-stock').value='1';
-  document.getElementById('f-cat').value='Général';
-  document.getElementById('f-cat-custom').value='';
-  imgEl.style.display='none';
-  document.getElementById('img-input').value='';
-  toast('✓ Produit publié avec succès !');
-  showView('catalogue');
-}
-
-function supprimer(id){
-  produits = produits.filter(function(p){ return p.id!==id; });
-  save(); render();
-  toast('Produit supprimé');
-}
-
-function setFiltre(cat, el){
-  filtre = cat;
-  document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
-  el.classList.add('active');
+function syncSearch(){
+  document.getElementById('search-input').value = document.getElementById('header-search').value;
   render();
 }
 
-var emojis = {'Vêtements':'👗','Chaussures':'👟','Accessoires':'👜','Électronique':'📱','Maison & Déco':'🏠','Alimentation':'🥘','Beauté':'💄','Sport':'⚽'};
-function ico(cat){ return emojis[cat]||'📦'; }
+function openModal(){document.getElementById('modal-bg').classList.remove('hidden')}
+function closeModal(){document.getElementById('modal-bg').classList.add('hidden')}
 
-function badgeS(s){
-  if(s===0) return '<span class="badge badge-out">Rupture</span>';
-  if(s<=3) return '<span class="badge badge-low">Stock faible ('+s+')</span>';
-  return '<span class="badge badge-ok">En stock ('+s+')</span>';
+function previewImg(input){
+  if(!input.files[0]) return;
+  var r=new FileReader();
+  r.onload=function(e){var img=document.getElementById('preview-img');img.src=e.target.result;img.style.display='block'};
+  r.readAsDataURL(input.files[0]);
+}
+function previewImg2(input){
+  if(!input.files[0]) return;
+  var r=new FileReader();
+  r.onload=function(e){var img=document.getElementById('preview-img2');img.src=e.target.result;img.style.display='block'};
+  r.readAsDataURL(input.files[0]);
+}
+
+function toast(msg){
+  var t=document.getElementById('toast');
+  t.textContent=msg;t.classList.add('show');
+  setTimeout(function(){t.classList.remove('show')},3000);
+}
+
+function _publier(nom,prix,desc,stock,cat,imgSrc){
+  if(!nom){toast('Saisissez un nom de produit');return false}
+  if(isNaN(prix)||prix<0){toast('Prix invalide');return false}
+  prods.unshift({id:Date.now(),nom,prix,desc,stock,cat,img:imgSrc});
+  save();toast('Produit publié !');render();return true;
+}
+
+function publier(){
+  var nom=document.getElementById('f-nom').value.trim();
+  var prix=parseFloat(document.getElementById('f-prix').value);
+  var desc=document.getElementById('f-desc').value.trim();
+  var stock=parseInt(document.getElementById('f-stock').value)||0;
+  var cat=document.getElementById('f-cat-custom').value.trim()||document.getElementById('f-cat').value;
+  var imgEl=document.getElementById('preview-img');
+  var img=imgEl.src&&imgEl.src.startsWith('data:')?imgEl.src:null;
+  if(_publier(nom,prix,desc,stock,cat,img)){
+    ['f-nom','f-desc','f-prix','f-cat-custom'].forEach(function(id){document.getElementById(id).value=''});
+    document.getElementById('f-stock').value='1';document.getElementById('f-cat').value='Général';
+    imgEl.style.display='none';document.getElementById('img-input').value='';
+    closeModal();showView('catalogue');
+  }
+}
+
+function publier2(){
+  var nom=document.getElementById('f2-nom').value.trim();
+  var prix=parseFloat(document.getElementById('f2-prix').value);
+  var desc=document.getElementById('f2-desc').value.trim();
+  var stock=parseInt(document.getElementById('f2-stock').value)||0;
+  var cat=document.getElementById('f2-cat-custom').value.trim()||document.getElementById('f2-cat').value;
+  var imgEl=document.getElementById('preview-img2');
+  var img=imgEl.src&&imgEl.src.startsWith('data:')?imgEl.src:null;
+  if(_publier(nom,prix,desc,stock,cat,img)){
+    ['f2-nom','f2-desc','f2-prix','f2-cat-custom'].forEach(function(id){document.getElementById(id).value=''});
+    document.getElementById('f2-stock').value='1';document.getElementById('f2-cat').value='Général';
+    imgEl.style.display='none';document.getElementById('img-input2').value='';
+    showView('catalogue');
+  }
+}
+
+function suppr(id,e){
+  e.stopPropagation();
+  prods=prods.filter(function(p){return p.id!==id});
+  save();render();toast('Produit supprimé');
+}
+
+function setFiltre(cat,el){
+  filtre=cat;
+  document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active')});
+  el.classList.add('active');render();
+}
+
+var ICONS={'Vêtements':'👗','Chaussures':'👟','Accessoires':'👜','Électronique':'📱','Maison & Déco':'🏠','Alimentation':'🥘','Beauté':'💄','Sport':'⚽'};
+function ico(c){return ICONS[c]||'📦'}
+
+function badgeStock(s){
+  if(s===0) return '<span class="prod-stock-badge b-out">Rupture</span>';
+  if(s<=3) return '<span class="prod-stock-badge b-low">Faible</span>';
+  return '<span class="prod-stock-badge b-ok">En stock</span>';
 }
 
 function render(){
-  var q = document.getElementById('search-input').value.toLowerCase();
-  var list = produits.filter(function(p){
-    var m = p.nom.toLowerCase().includes(q)||(p.desc||'').toLowerCase().includes(q)||p.cat.toLowerCase().includes(q);
-    return m && (filtre==='tous'||p.cat===filtre);
+  var q=(document.getElementById('search-input')||{value:''}).value.toLowerCase();
+  var list=prods.filter(function(p){
+    return (p.nom.toLowerCase().includes(q)||(p.desc||'').toLowerCase().includes(q)||p.cat.toLowerCase().includes(q))
+      &&(filtre==='tous'||p.cat===filtre);
   });
 
-  // stats
-  document.getElementById('stat-total').textContent = produits.length;
-  document.getElementById('stat-cats').textContent = [...new Set(produits.map(function(p){return p.cat;}))].length;
-  document.getElementById('stat-val').textContent = produits.reduce(function(s,p){return s+p.prix*p.stock;},0).toLocaleString('fr-DZ');
-  document.getElementById('hero-sub').textContent = produits.length+' produit'+(produits.length>1?'s':'')+' dans votre boutique';
-  document.getElementById('count-badge').textContent = list.length+' produit'+(list.length>1?'s':'');
+  document.getElementById('stat-total').textContent=prods.length;
+  document.getElementById('stat-cats').textContent=[...new Set(prods.map(function(p){return p.cat}))].length;
+  document.getElementById('stat-val').textContent=prods.reduce(function(s,p){return s+p.prix*p.stock},0).toLocaleString('fr-DZ');
+  document.getElementById('hero-sub').textContent=prods.length+' produit'+(prods.length>1?'s':'')+' dans votre boutique';
+  document.getElementById('count-badge').textContent=list.length+' produit'+(list.length>1?'s':'');
 
-  // chips
-  var cats = [...new Set(produits.map(function(p){return p.cat;}))];
-  var c = '<span class="chip '+(filtre==='tous'?'active':'')+'" onclick="setFiltre(\'tous\',this)">Tous ('+produits.length+')</span>';
-  cats.forEach(function(cat){
-    var n = produits.filter(function(p){return p.cat===cat;}).length;
-    c += '<span class="chip '+(filtre===cat?'active':'')+'" onclick="setFiltre(\''+cat.replace(/'/g,"\\'")+'\''+',this)">'+ico(cat)+' '+cat+' ('+n+')</span>';
+  var cats=[...new Set(prods.map(function(p){return p.cat}))];
+  var ch='<button class="chip '+(filtre==='tous'?'active':'')+'" onclick="setFiltre(\'tous\',this)">TOUS ('+prods.length+')</button>';
+  cats.forEach(function(c){
+    var n=prods.filter(function(p){return p.cat===c}).length;
+    ch+='<button class="chip '+(filtre===c?'active':'')+'" onclick="setFiltre(\''+c.replace(/'/g,"\\'")+'\',this)">'+ico(c)+' '+c.toUpperCase()+' ('+n+')</button>';
   });
-  document.getElementById('chips').innerHTML = c;
+  document.getElementById('chips').innerHTML=ch;
 
-  // grid
-  var grid = document.getElementById('grid');
-  if(list.length===0){
-    var msg = produits.length===0 ? 'Publiez votre premier produit pour démarrer' : 'Aucun produit ne correspond à votre recherche';
-    var btn = produits.length===0 ? '<button class="btn-primary" style="width:auto;margin-top:0" onclick="showView(\'ajouter\')">Publier un produit</button>' : '';
-    grid.innerHTML = '<div class="empty"><div class="empty-icon">'+(produits.length===0?'🛍️':'🔍')+'</div><h3>'+(produits.length===0?'Catalogue vide':'Aucun résultat')+'</h3><p>'+msg+'</p>'+btn+'</div>';
-  } else {
-    grid.innerHTML = list.map(function(p){
-      return '<div class="product-card">'+
-        '<div class="prod-img">'+(p.img?'<img src="'+p.img+'" alt="'+p.nom+'">':ico(p.cat))+'<div class="prod-img-bar"></div></div>'+
-        '<div class="prod-body">'+
-          '<div class="prod-cat">'+p.cat+'</div>'+
-          '<div class="prod-name">'+p.nom+'</div>'+
-          (p.desc?'<div class="prod-desc">'+p.desc+'</div>':'')+
-          '<div class="prod-footer">'+
-            '<div class="prod-price">'+p.prix.toLocaleString('fr-DZ')+' <small>DA</small></div>'+
-            '<div class="prod-actions">'+badgeS(p.stock)+'<button class="btn-del" onclick="supprimer('+p.id+')">Supprimer</button></div>'+
-          '</div>'+
-        '</div>'+
-      '</div>';
-    }).join('');
+  var g=document.getElementById('grid');
+  if(!list.length){
+    var msg=prods.length===0?'Publiez votre premier produit pour démarrer':'Aucun produit ne correspond';
+    var btn=prods.length===0?'<button class="btn-submit" style="clip-path:none" onclick="openModal()">+ Publier un produit</button>':'';
+    g.innerHTML='<div class="empty"><div class="empty-icon">'+(prods.length===0?'🎮':'🔍')+'</div><h3>'+(prods.length===0?'Catalogue vide':'Aucun résultat')+'</h3><p>'+msg+'</p>'+btn+'</div>';
+    return;
   }
+
+  g.innerHTML=list.map(function(p){
+    return '<div class="prod-card">'+
+      '<div class="prod-thumb">'+
+        (p.img?'<img src="'+p.img+'" alt="'+p.nom+'">':'<div class="prod-emoji">'+ico(p.cat)+'</div>')+
+        '<div class="prod-overlay"></div>'+
+        '<div class="prod-red-bar"></div>'+
+        '<div class="prod-cat-tag">'+p.cat+'</div>'+
+        badgeStock(p.stock)+
+      '</div>'+
+      '<div class="prod-body">'+
+        '<div class="prod-cat">'+p.cat+'</div>'+
+        '<div class="prod-name">'+p.nom+'</div>'+
+        (p.desc?'<div class="prod-desc">'+p.desc+'</div>':'')+
+        '<div class="prod-footer">'+
+          '<div class="prod-price">'+p.prix.toLocaleString('fr-DZ')+' <small>DA</small></div>'+
+          '<button class="btn-del" onclick="suppr('+p.id+',event)">Supprimer</button>'+
+        '</div>'+
+      '</div>'+
+    '</div>';
+  }).join('');
 }
 
 render();
